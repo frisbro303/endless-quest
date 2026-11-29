@@ -28,7 +28,7 @@ Supervised by Prof. Ingrid Daubechies.
 *Landmarks Are Sections: Gaussian Process Landmarking on Fiber Bundles*, Duke University & University of Southern Denmark, 2024 – present \
 Developing a framework I conceived for jointly landmarking shape collections via Gaussian processes defined on fiber bundles. _Manuscript in preparation._
 
-*Statistical Shape Analysis of _Drosophila_ Wings*, Duke University, University of Chicago & University of Southern Denmark, 2024 – present \
+*Statistical Shape Analysis of _Drosophila_ Wings*, Duke University, Northwestern University & University of Southern Denmark, 2024 – present \
 Using diffusion maps and horizontal diffusion maps to analyze the wing shapes of _Drosophila_ (fruit flies). _Manuscript in preparation._
 
 *Automated Analysis of Bone Fragment Breakage*, Duke University, University of Minnesota (AMAAZE) & University of Southern Denmark, 2025 – present \
