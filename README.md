@@ -1,6 +1,6 @@
 # Endless Quest
 
-Source of a personal blog, written in Typst.
+ My personal blog on math and research.
 
 ## Dependencies
 
