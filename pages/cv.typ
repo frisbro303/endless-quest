@@ -40,7 +40,7 @@ Bachelor's thesis: _Fiber Bundle Landmarking of Shape Collections_, supervised b
 Developing a framework I conceived for jointly landmarking shape collections via Gaussian processes defined on fiber bundles, building on my bachelor's thesis. _Manuscript in preparation._
 
 *Statistical Shape Analysis of _Drosophila_ Wings*, Duke University, Northwestern University, Bar-Ilan University & University of Southern Denmark, 2024 – present \
-Applying Horizontal Diffusion Maps and building shape models to analyze biological signal in shape variation across a collection of _Drosophila_ (fruit fly) wings. _Manuscript in preparation._
+Applying Horizontal Diffusion Maps and building shape models to analyze biological signal in shape variation across a collection of _Drosophila_ (fruit fly) wings. _Manuscripts in preparation._
 
 *Automated Analysis of Bone Fragment Breakage*, Duke University, University of Minnesota (AMAAZE), University of North Carolina at Greensboro & Bar-Ilan University, 2025 – present \
 Developing and implementing methods that segment break faces on 3D meshes of bone fragments and quantify their surface features with spectral and topological summaries, to investigate whether early hominins were the agents of breakage.
